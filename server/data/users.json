@@ -1,0 +1,29 @@
+[
+  {
+    "_id": "660a31e0f1d318440875c202",
+    "username": "Deepanshu Sharma",
+    "email": "xyz190920005@gmail.com",
+    "password": "$2a$10$yWGSgmdvd.fZTzkWg8Wq6ee4uwsUPCxUybd3kHmFpAjh3dDDDpRXq",
+    "avatarColor": "#6B4CFF",
+    "createdAt": "2026-07-07T17:36:44.577Z",
+    "updatedAt": "2026-07-07T17:36:44.577Z"
+  },
+  {
+    "_id": "cef8eadb81ee54565a66fe2d",
+    "username": "Riya",
+    "email": "ryz190920005@gmail.com",
+    "password": "$2a$10$3o/At9m6Oc53vI1VIL.12.NywxC2HZb9gBsY342iOXEmcTROZ7T36",
+    "avatarColor": "#6B4CFF",
+    "createdAt": "2026-07-07T17:39:08.731Z",
+    "updatedAt": "2026-07-07T17:39:08.731Z"
+  },
+  {
+    "_id": "72cb7a7fdd720951979ca5ee",
+    "username": "Priya",
+    "email": "pyz190920005@gmail.com",
+    "password": "$2a$10$EpBpitedken9IcqImu0Zru6fmQ2lqTxl4cgiv2G7PBM8lQrtKa/Ba",
+    "avatarColor": "#FFB07C",
+    "createdAt": "2026-07-07T17:45:08.139Z",
+    "updatedAt": "2026-07-07T17:45:08.139Z"
+  }
+]

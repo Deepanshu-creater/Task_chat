@@ -1,0 +1,389 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Brutalist Theme Color Palette */
+  --color-deep-green: #0F2E1F;
+  --color-forest-green: #1E4D34;
+  --color-bright-peach: #FFB07C;
+  --color-dark-violet: #6B4CFF;
+  --color-charcoal: #0B0B0F;
+  --color-slate: #1A1A22;
+  --color-pure-white: #FFFFFF;
+  --color-pure-black: #000000;
+  --color-dim-gray: #3A3A4A;
+  
+  /* Borders and Shadows */
+  --border-width: 3px;
+  --border-brutal: var(--border-width) solid var(--color-pure-black);
+  --border-brutal-accent: var(--border-width) solid var(--color-bright-peach);
+  --border-brutal-violet: var(--border-width) solid var(--color-dark-violet);
+  --border-brutal-green: var(--border-width) solid var(--color-forest-green);
+  
+  --shadow-brutal: 4px 4px 0px var(--color-pure-black);
+  --shadow-brutal-hover: 6px 6px 0px var(--color-pure-black);
+  --shadow-brutal-active: 2px 2px 0px var(--color-pure-black);
+  --shadow-brutal-violet: 4px 4px 0px var(--color-dark-violet);
+  --shadow-brutal-peach: 4px 4px 0px var(--color-bright-peach);
+}
+
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: var(--color-charcoal);
+  color: var(--color-pure-white);
+  overflow-x: hidden;
+  height: 100vh;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-charcoal);
+  border-left: var(--border-brutal);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-forest-green);
+  border: 2px solid var(--color-charcoal);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-bright-peach);
+}
+
+/* Brutalist Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+/* Forms and Inputs */
+.input-brutal {
+  width: 100%;
+  padding: 12px 16px;
+  background-color: var(--color-slate);
+  color: var(--color-pure-white);
+  border: var(--border-brutal);
+  font-family: 'Outfit', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.input-brutal::placeholder {
+  color: #8A8A9A;
+}
+
+.input-brutal:focus {
+  border-color: var(--color-bright-peach);
+  box-shadow: 3px 3px 0px var(--color-pure-black);
+}
+
+.checkbox-brutal {
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border: var(--border-brutal);
+  background-color: var(--color-slate);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.checkbox-brutal:checked {
+  background-color: var(--color-bright-peach);
+}
+
+.checkbox-brutal:checked::after {
+  content: '✓';
+  color: var(--color-pure-black);
+  font-weight: 900;
+  font-size: 16px;
+}
+
+/* Buttons */
+.btn-brutal {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 15px;
+  padding: 12px 24px;
+  background-color: var(--color-bright-peach);
+  color: var(--color-pure-black);
+  border: var(--border-brutal);
+  box-shadow: var(--shadow-brutal);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: transform 0.05s ease, box-shadow 0.05s ease;
+}
+
+.btn-brutal:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow-brutal-hover);
+}
+
+.btn-brutal:active {
+  transform: translate(2px, 2px);
+  box-shadow: var(--shadow-brutal-active);
+}
+
+.btn-brutal:disabled {
+  background-color: var(--color-dim-gray);
+  color: #8A8A9A;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.btn-brutal.violet {
+  background-color: var(--color-dark-violet);
+  color: var(--color-pure-white);
+}
+
+.btn-brutal.green {
+  background-color: var(--color-forest-green);
+  color: var(--color-pure-white);
+}
+
+.btn-brutal-icon {
+  width: 44px;
+  height: 44px;
+  background-color: var(--color-slate);
+  border: var(--border-brutal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--color-pure-white);
+  box-shadow: var(--shadow-brutal);
+  transition: transform 0.05s ease, box-shadow 0.05s ease;
+}
+
+.btn-brutal-icon:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow-brutal-hover);
+  background-color: var(--color-forest-green);
+}
+
+.btn-brutal-icon:active {
+  transform: translate(2px, 2px);
+  box-shadow: var(--shadow-brutal-active);
+}
+
+/* Chat Layout Container */
+.app-container {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  background-color: var(--color-charcoal);
+  overflow: hidden;
+}
+
+/* Sidebar & panels */
+.sidebar-panel {
+  width: 80px;
+  height: 100%;
+  background-color: var(--color-charcoal);
+  border-right: var(--border-brutal);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 0;
+}
+
+.list-panel {
+  flex: 1;
+  max-width: 380px;
+  height: 100%;
+  background-color: var(--color-slate);
+  border-right: var(--border-brutal);
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-panel {
+  flex: 2;
+  height: 100%;
+  background-color: var(--color-charcoal);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Auth Page layout */
+.auth-wrapper {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-charcoal);
+  padding: 20px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 440px;
+  background-color: var(--color-slate);
+  border: var(--border-brutal);
+  box-shadow: 8px 8px 0px var(--color-pure-black);
+  padding: 32px;
+  position: relative;
+}
+
+.auth-card::before {
+  content: '';
+  position: absolute;
+  top: -12px;
+  right: 20px;
+  width: 40px;
+  height: 12px;
+  background-color: var(--color-forest-green);
+  border: var(--border-brutal);
+  border-bottom: none;
+}
+
+.auth-title {
+  font-size: 48px;
+  color: var(--color-bright-peach);
+  text-align: center;
+  margin-bottom: 8px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.auth-subtitle {
+  color: #8A8A9A;
+  text-align: center;
+  margin-bottom: 24px;
+  font-size: 14px;
+}
+
+/* User Avatar Blocks */
+.avatar-brutal {
+  width: 48px;
+  height: 48px;
+  border: var(--border-brutal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 18px;
+  color: var(--color-pure-white);
+  text-transform: uppercase;
+  font-family: 'Space Grotesk', sans-serif;
+  user-select: none;
+}
+
+.avatar-large {
+  width: 80px;
+  height: 80px;
+  font-size: 32px;
+  margin: 0 auto 16px auto;
+}
+
+/* Status Indicator Dot */
+.status-dot {
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--color-pure-black);
+  background-color: #8A8A9A;
+  display: inline-block;
+}
+
+.status-dot.online {
+  background-color: var(--color-bright-peach);
+}
+
+/* Chat Message Items */
+.message-bubble {
+  max-width: 70%;
+  padding: 14px 18px;
+  border: var(--border-brutal);
+  box-shadow: 3px 3px 0px var(--color-pure-black);
+  margin-bottom: 12px;
+  word-break: break-word;
+  line-height: 1.5;
+}
+
+.message-bubble.outgoing {
+  background-color: var(--color-bright-peach);
+  color: var(--color-pure-black);
+  align-self: flex-end;
+}
+
+.message-bubble.incoming {
+  background-color: var(--color-forest-green);
+  color: var(--color-pure-white);
+  align-self: flex-start;
+}
+
+/* Header UI Blocks */
+.header-brutal {
+  padding: 20px 24px;
+  border-bottom: var(--border-brutal);
+  background-color: var(--color-charcoal);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* List Items (Chats list, Users list) */
+.list-item-brutal {
+  padding: 16px 20px;
+  border-bottom: var(--border-brutal-dim);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+  transition: background-color 0.1s ease;
+}
+
+.list-item-brutal:hover {
+  background-color: var(--color-deep-green);
+}
+
+.list-item-brutal.active {
+  background-color: var(--color-forest-green);
+  border-left: 6px solid var(--color-bright-peach);
+}
+
+/* Mobile Responsiveness Rules */
+@media (max-width: 768px) {
+  .sidebar-panel {
+    display: none; /* Hide wide sidebar on mobile */
+  }
+  
+  .list-panel {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .chat-panel {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 10;
+  }
+}

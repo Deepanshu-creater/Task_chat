@@ -1,0 +1,58 @@
+[
+  {
+    "_id": "8e5e583c0ce915d896f179f9",
+    "sender": "660a31e0f1d318440875c202",
+    "recipient": "cef8eadb81ee54565a66fe2d",
+    "content": "Hello",
+    "createdAt": "2026-07-07T17:39:47.780Z",
+    "updatedAt": "2026-07-07T17:39:47.780Z"
+  },
+  {
+    "_id": "752eede89a84be76e9b44908",
+    "sender": "cef8eadb81ee54565a66fe2d",
+    "recipient": "660a31e0f1d318440875c202",
+    "content": "how are you",
+    "createdAt": "2026-07-07T17:39:54.867Z",
+    "updatedAt": "2026-07-07T17:39:54.867Z"
+  },
+  {
+    "_id": "06645b8cf33b539c0109a076",
+    "sender": "660a31e0f1d318440875c202",
+    "recipient": "cef8eadb81ee54565a66fe2d",
+    "content": "I am fine",
+    "createdAt": "2026-07-07T17:40:06.624Z",
+    "updatedAt": "2026-07-07T17:40:06.624Z"
+  },
+  {
+    "_id": "bf0ce4c528b21fd3e981cbf4",
+    "sender": "660a31e0f1d318440875c202",
+    "recipient": "cef8eadb81ee54565a66fe2d",
+    "content": "hkjkkjhhjk",
+    "createdAt": "2026-07-07T17:42:25.320Z",
+    "updatedAt": "2026-07-07T17:42:25.320Z"
+  },
+  {
+    "_id": "ffa37eb96b41c19ee60e7dce",
+    "sender": "660a31e0f1d318440875c202",
+    "recipient": "72cb7a7fdd720951979ca5ee",
+    "content": "Hello",
+    "createdAt": "2026-07-07T17:46:19.510Z",
+    "updatedAt": "2026-07-07T17:46:19.510Z"
+  },
+  {
+    "_id": "a1091b61eb907f0c5b7c831a",
+    "sender": "72cb7a7fdd720951979ca5ee",
+    "recipient": "660a31e0f1d318440875c202",
+    "content": "Get out",
+    "createdAt": "2026-07-07T17:46:31.599Z",
+    "updatedAt": "2026-07-07T17:46:31.599Z"
+  },
+  {
+    "_id": "44dd1bd000614a6fe8f2acf5",
+    "sender": "72cb7a7fdd720951979ca5ee",
+    "recipient": "cef8eadb81ee54565a66fe2d",
+    "content": "Hello",
+    "createdAt": "2026-07-08T05:20:52.736Z",
+    "updatedAt": "2026-07-08T05:20:52.736Z"
+  }
+]
